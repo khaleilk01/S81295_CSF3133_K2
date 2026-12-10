@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cat Lovers Club — Homepage</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 6) Page Scroll Progress Bar -->
+  <div class="progress-wrapper" aria-hidden="true">
+    <div id="progressBar" class="progress-bar"></div>
+  </div>
+
+  <!-- 3) Vertical Side Navigation -->
+  <aside class="sidenav" aria-label="Primary Section Navigation">
+    <div class="brand">Cat Club</div>
+    <nav>
+      <a href="#hero" class="nav-link active">Home</a>
+      <a href="#join" class="nav-link">Join Club</a>
+      <a href="#breeds" class="nav-link">Breeds</a>
+      <a href="#garfield" class="nav-link">Garfield</a>
+      <a href="#faq" class="nav-link">FAQ</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content Container -->
+  <main class="main-content">
+    <!-- 1) Transparent Image Text -->
+    <section id="hero" class="hero-section">
+      <div class="hero-overlay">
+        <span class="badge">Light Brown &amp; Grey Edition</span>
+        <h1>Purr &amp; Pause</h1>
+        <p>A simple, calm space for cat lovers to explore breeds, share stories, and connect.</p>
+      </div>
+    </section>
+
+    <!-- 2) Form on Image (Cat Lovers Club Sign-Up / Login) -->
+    <section id="join" class="section">
+      <div class="section-header">
+        <h2>Cat Lovers Club Access</h2>
+        <p>Switch between signing up or logging in over a featured photo.</p>
+      </div>
+
+      <div class="form-bg-box">
+        <div class="form-card">
+          <div class="form-tabs" role="tablist">
+            <button type="button" id="signupTab" class="tab-btn active" role="tab" aria-selected="true">Sign Up</button>
+            <button type="button" id="loginTab" class="tab-btn" role="tab" aria-selected="false">Log In</button>
+          </div>
+
+          <!-- Sign-Up Form -->
+          <form id="signupForm" class="club-form active">
+            <label for="signupName">Your Name</label>
+            <input type="text" id="signupName" placeholder="e.g., Amina" required />
+
+            <label for="signupEmail">Email Address</label>
+            <input type="email" id="signupEmail" placeholder="amina@example.com" required />
+
+            <label for="signupBreed">Favorite Cat Breed</label>
+            <select id="signupBreed">
+              <option value="British Shorthair">British Shorthair</option>
+              <option value="Ragdoll">Ragdoll</option>
+              <option value="Maine Coon">Maine Coon</option>
+              <option value="Scottish Fold">Scottish Fold</option>
+            </select>
+
+            <button type="submit" class="submit-btn">Join the Club</button>
+            <p id="signupMessage" class="form-status" aria-live="polite"></p>
+          </form>
+
+          <!-- Log-In Form -->
+          <form id="loginForm" class="club-form">
+            <label for="loginEmail">Email Address</label>
+            <input type="email" id="loginEmail" placeholder="member@example.com" required />
+
+            <label for="loginPassword">Password</label>
+            <input type="password" id="loginPassword" placeholder="Enter password" required />
+
+            <button type="submit" class="submit-btn">Log In</button>
+            <p id="loginMessage" class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4) Automatic Slideshow: Cat Breeds -->
+    <section id="breeds" class="section">
+      <div class="section-header">
+        <h2>Cat Breeds Slideshow</h2>
+        <p>Transitions automatically every 4 seconds, or use the controls below.</p>
+      </div>
+
+      <div class="slideshow-box">
+        <div class="slide active">
+          <img
+            src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=1000&q=80"
+            alt="Cat portrait showing calm expression and soft fur"
+          />
+          <div class="slide-caption">
+            <h3>European &amp; Domestic Shorthair</h3>
+            <p>Adaptable, affectionate companions known for easy care and curious personalities.</p>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img
+            src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=1000&q=80"
+            alt="Close-up of a fluffy cat with expressive eyes"
+          />
+          <div class="slide-caption">
+            <h3>Ragdoll</h3>
+            <p>Gentle, laid-back cats famous for semi-long silky coats and calm temperaments.</p>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img
+            src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=1000&q=80"
+            alt="Playful cat wearing glasses looking curious"
+          />
+          <div class="slide-caption">
+            <h3>Maine Coon</h3>
+            <p>Large, friendly working cats with tufted ears, bushy tails, and a playful streak.</p>
+          </div>
+        </div>
+
+        <div class="slideshow-controls">
+          <button type="button" id="prevSlide" class="ctrl-btn">Prev</button>
+          <button type="button" id="toggleSlide" class="ctrl-btn">Pause</button>
+          <button type="button" id="nextSlide" class="ctrl-btn">Next</button>
+        </div>
+        <div id="slideDots" class="slide-dots" aria-label="Slide indicators"></div>
+      </div>
+    </section>
+
+    <!-- 5) Profile Card: Garfield -->
+    <section id="garfield" class="section">
+      <div class="section-header">
+        <h2>Featured Cat Profile</h2>
+        <p>A simple profile card highlighting a classic comic cat.</p>
+      </div>
+
+      <article class="profile-card">
+        <img
+          src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=600&q=80"
+          alt="Warm ginger cat resting comfortably"
+          class="profile-img"
+        />
+        <div class="profile-body">
+          <h3>Garfield</h3>
+          <p class="profile-role">Famous Comic Strip Cat</p>
+          <p class="profile-desc">
+            Known for loving naps, eyeing lasagna, and having strong opinions about Mondays—represented here with a cozy ginger look.
+          </p>
+          <div class="social-links" aria-label="Social media links">
+            <a href="#garfield" class="social-icon" title="Website" aria-label="Website">Web</a>
+            <a href="#garfield" class="social-icon" title="Share" aria-label="Share">Share</a>
+            <a href="#garfield" class="social-icon" title="Community" aria-label="Community">Club</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- 7) Collapsible Sections -->
+    <section id="faq" class="section">
+      <div class="section-header">
+        <h2>Collapsible Club Notes</h2>
+        <p>Click any heading below to expand or collapse details.</p>
+      </div>
+
+      <div class="collapsible-list">
+        <div class="collapsible-item">
+          <button type="button" class="collapsible-btn" aria-expanded="false">
+            <span>How does the automatic slideshow work?</span>
+            <span class="plus-minus">+</span>
+          </button>
+          <div class="collapsible-panel">
+            <p>JavaScript cycles through slide elements on a timer and pauses automatically if you click Pause or navigate manually.</p>
+          </div>
+        </div>
+
+        <div class="collapsible-item">
+          <button type="button" class="collapsible-btn" aria-expanded="false">
+            <span>Why use light brown and light grey tones?</span>
+            <span class="plus-minus">+</span>
+          </button>
+          <div class="collapsible-panel">
+            <p>Warm light browns paired with soft light greys keep contrast gentle and easy to read across cards, forms, and navigation.</p>
+          </div>
+        </div>
+
+        <div class="collapsible-item">
+          <button type="button" class="collapsible-btn" aria-expanded="false">
+            <span>How are files separated in this lab project?</span>
+            <span class="plus-minus">+</span>
+          </button>
+          <div class="collapsible-panel">
+            <p>Structure lives in <strong>index.html</strong>, layout and colors in <strong>styles.css</strong>, and interactivity in <strong>script.js</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
