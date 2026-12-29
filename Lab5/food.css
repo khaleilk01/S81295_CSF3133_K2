@@ -1,0 +1,127 @@
+/* Global Reset & Base Typography */
+body {
+    font-family: 'Open Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #FBF7F0;
+    color: #2C2C2C;
+}
+
+/* 1. Header with Background Image */
+header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url("header-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ffffff;
+    text-align: center;
+    padding: 65px 20px 45px 20px;
+}
+
+header h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 42px;
+    margin: 0 0 8px 0;
+}
+
+header p {
+    font-size: 16px;
+    margin: 0;
+}
+
+/* 2. Horizontal Navigation Bar */
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333333;
+}
+
+nav li {
+    float: left;
+}
+
+nav li a {
+    display: block;
+    color: #ffffff;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav li a:hover:not(.active) {
+    background-color: #111111;
+}
+
+nav li a.active {
+    background-color: #E67E22;
+}
+
+/* 3. Main Content Container */
+main {
+    width: 90%;
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 10px 0 30px 0;
+}
+
+section p {
+    text-align: justify;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* 5. Stalls and Menu Table */
+.table-box {
+    border: 2px solid #C0392B;
+    padding: 6px;
+    background-color: #ffffff;
+}
+
+#menu-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 15px;
+}
+
+#menu-table td,
+#menu-table th {
+    border: 1px solid #dddddd;
+    padding: 12px 14px;
+}
+
+#menu-table th {
+    background-color: #E67E22;
+    color: #ffffff;
+    text-transform: uppercase;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+}
+
+#menu-table tr:nth-child(even) {
+    background-color: #F2F2F2;
+}
+
+#menu-table tr:hover {
+    background-color: #FDEBD0;
+}
+
+.price-col {
+    text-align: right;
+}
+
+/* 6. Footer */
+footer {
+    background-color: #EFE6D8;
+    color: #2C2C2C;
+    text-align: center;
+    padding: 16px;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 0;
+}
