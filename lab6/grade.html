@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Student Grade Calculator</h2>
+
+    <!-- Form returns checkMark() to prevent page reload -->
+    <form name="gradeForm" onsubmit="return checkMark()">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="mark">Mark (0-100):</label><br>
+        <input type="text" id="mark" name="mark"><br><br>
+
+        <button type="submit">Check Grade</button>
+        <button type="button" onclick="randomMark()">Random Mark</button>
+    </form>
+
+    <p id="result"></p>
+    <p id="checkedDate"></p>
+
+    <button type="button" onclick="showTable()">Show Grade Table</button>
+    <div id="tableContainer"></div>
+
+    <!-- Fixed script filename from grades.js to grade.js -->
+    <script src="grade.js"></script>
+</body>
+</html>

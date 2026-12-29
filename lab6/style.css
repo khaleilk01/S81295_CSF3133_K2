@@ -1,0 +1,98 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f9;
+    color: #333333;
+}
+
+header {
+    background-color: #154360;
+    color: #ffffff;
+    padding: 20px;
+}
+
+section {
+    background-color: #ffffff;
+    margin: 15px auto;
+    padding: 15px 20px;
+    width: 92%;
+    max-width: 900px;
+    border: 1px solid #d5dbdb;
+    border-radius: 6px;
+}
+
+/* Buttons */
+button {
+    background-color: #2e86c1;
+    color: #ffffff;
+    border: none;
+    padding: 10px 18px;
+    margin-right: 6px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #1b4f72;
+}
+
+/* Arena & Fixed-size Images */
+.arena {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.arena img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    border: 2px solid #d5dbdb;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+.vs {
+    font-size: 24px;
+    font-weight: bold;
+    color: #7f8c8d;
+}
+
+/* History Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #bdc3c7;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #154360;
+    color: #ffffff;
+}
+
+.actions {
+    margin-top: 15px;
+}
+
+#result {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #555555;
+}
