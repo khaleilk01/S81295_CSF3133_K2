@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+    <!-- Fixed Vertical Side Navigation -->
+    <nav class="sidenav">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Main Content Area (offset to avoid overlapping side nav) -->
+    <main class="main-content">
+
+        <!-- Banner Section with Transparent Overlay Text -->
+        <header id="about" class="banner">
+            <img src="fitness-banner.jpg" alt="Students exercising at KampusFit">
+            <div class="banner-overlay">
+                <h1>KampusFit Club</h1>
+                <p>Train Smarter. Stay Stronger. Build Community on Campus.</p>
+            </div>
+        </header>
+
+        <!-- About Club Description -->
+        <section class="section">
+            <h2>About KampusFit</h2>
+            <p>
+                KampusFit brings UMT students together for weekly group workouts, outdoor runs,
+                and wellness workshops. Whether you are a beginner or an athlete, we welcome you!
+            </p>
+        </section>
+
+        <!-- Coach Profile Card Section -->
+        <section id="coach" class="section">
+            <h2>Meet Our Coach</h2>
+            <div class="profile-card">
+                <img src="coach.jpg" alt="Coach Amir" class="profile-img">
+                <h3>Coach Amir Hakimi</h3>
+                <p class="title">Certified Fitness Trainer</p>
+                <p>
+                    Specializing in bodyweight strength, running endurance, and student-friendly
+                    nutrition plans with over 5 years of coaching experience.
+                </p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+                <button type="button" class="contact-btn">Contact</button>
+            </div>
+        </section>
+
+        <!-- Join Section: Progress Bar & Form Placed Over Background Image -->
+        <section id="join" class="section">
+            <h2>Join KampusFit</h2>
+
+            <!-- Form Completion Progress Bar -->
+            <div class="progress-wrapper">
+                <div class="progress-container">
+                    <div class="progress-bar" id="formProgress">0%</div>
+                </div>
+                <p id="progressMsg"></p>
+            </div>
+
+            <!-- Form Over Image -->
+            <div class="bg-form-container">
+                <form id="joinForm" class="overlay-form" action="join.php" method="post">
+                    <h3>Sign-Up Form</h3>
+
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="012-3456789" required>
+
+                    <label for="activity">Preferred Activity</label>
+                    <select id="activity" name="activity" required>
+                        <option value="">-- Select an activity --</option>
+                        <option value="Running">Running Club</option>
+                        <option value="HIIT">HIIT &amp; Cardio</option>
+                        <option value="Strength">Strength Training</option>
+                        <option value="Yoga">Yoga &amp; Mobility</option>
+                    </select>
+
+                    <button type="submit" class="submit-btn">Join Now</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Link to external JavaScript file -->
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>
