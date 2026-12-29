@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Bookstore</title>
+    <!-- Google Fonts: Roboto (body) and Merriweather (headings) -->
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Fixed rel="stylesheets" to rel="stylesheet" -->
+    <link rel="stylesheet" href="shop.css">
+    <!-- Internal CSS (moved inside <head>) -->
+    <style>
+        h1 {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!--
+    Error List (from given code):
+    Error 1 (shop.html, Line 5): Google Fonts URL used css?family=Roboto:wght@400;700 instead of css2?family=Roboto:wght@400;700.
+    Error 2 (shop.html, Line 6): rel="stylesheets" is invalid. Should be rel="stylesheet".
+    Error 3 (shop.html, Lines 10-12): <style> element was placed inside <body> instead of <head>.
+    Error 4 (shop.html, Line 18): Inline style syntax error "color=#1B4F72;". Should use a colon "color: #1B4F72;" (overridden to white in Part 2 header).
+    Error 5 (shop.html, Line 20): Table id="product" did not match CSS selector #products. Should be id="products".
+    Error 6 (shop.css, Line 2): Font name typo "'Robotto'". Should be "'Roboto'".
+    Error 7 (shop.css, Line 4): "background-repeat: no repeat;" missing hyphen. Should be "no-repeat;".
+    Error 8 (shop.css, Line 5): Property typo "bacground-position". Should be "background-position".
+    Error 9 (shop.css, Line 18): "display: inline;" ignores vertical padding on nav links. Should be "display: block;".
+    Error 10 (shop.css, Line 23): Selector typo "li:a:hover". Should be "li a:hover".
+    Error 11 (shop.css, Line 27): Invalid value "border-collapse: collapsed;". Should be "collapse;".
+    Error 12 (shop.css, Line 34): "tr:nth-child(2)" only styles row 2 instead of all even rows. Should be "tr:nth-child(even)".
+    Error 13 (shop.css, Line 37): Invalid pseudo-class "tr:hovered". Should be "tr:hover".
+    Error 14 (shop.css, Line 45): Missing semicolon after "background-color: #f1f1f1".
+    -->
+
+    <!-- Part 2: Header with books.jpg background image -->
+    <header id="home">
+        <h1 style="color: white;">Campus Bookstore</h1>
+    </header>
+
+    <!-- Horizontal Navigation Bar with .active class -->
+    <nav>
+        <ul>
+            <li><a class="active" href="#home">Home</a></li>
+            <li><a href="#books">Books</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="books">
+        <p>Textbooks, stationery and more for every student.</p>
+
+        <table id="products">
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Category</th>
+                    <th class="price-col">Price (RM)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Web Design Basics</td>
+                    <td>Textbook</td>
+                    <td class="price-col">45.00</td>
+                </tr>
+                <tr>
+                    <td>A4 Notebook</td>
+                    <td>Stationery</td>
+                    <td class="price-col">6.50</td>
+                </tr>
+                <tr>
+                    <td>USB Drive 32GB</td>
+                    <td>Gadget</td>
+                    <td class="price-col">25.00</td>
+                </tr>
+                <tr>
+                    <td>Highlighter Set</td>
+                    <td>Stationery</td>
+                    <td class="price-col">9.90</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>&copy; 2026 Campus Bookstore</p>
+    </footer>
+
+</body>
+</html>
