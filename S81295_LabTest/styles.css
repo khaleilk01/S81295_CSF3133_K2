@@ -1,0 +1,82 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  color: #212529;
+  padding-top: 66px;
+  scroll-behavior: smooth;
+}
+
+.active-nav-pill {
+  background-color: #e9ecef;
+  border-radius: 6px;
+  padding-left: 12px !important;
+  padding-right: 12px !important;
+  font-weight: 500;
+}
+
+
+.hero-section {
+  background-color: #f4f5f7;
+  padding: 60px 0;
+}
+
+.event-badge {
+  background-color: #dee2e6;
+  color: #343a40;
+  font-size: 0.75rem;
+  letter-spacing: 0.5px;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.lead-text {
+  font-size: 1.05rem;
+  color: #495057;
+}
+
+.hero-placeholder {
+  background-color: #d8dce0;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  height: 240px;
+}
+
+.hero-icon {
+  font-size: 5rem;
+  color: #6c757d;
+}
+
+.tagline-box {
+  background-color: #f8f9fa;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+}
+
+.programme-card {
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.programme-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.card-img-placeholder {
+  background-color: #d8dce0;
+  height: 110px;
+  font-size: 2.75rem;
+  color: #6c757d;
+}
+
+.registration-box {
+  background-color: #ffffff;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+}
+
+.footer-section {
+  background-color: #f4f5f7;
+}

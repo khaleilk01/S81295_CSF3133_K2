@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Technology Seminar 2027</title>
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="#home">
+                <i class="bi bi-diamond-fill me-2"></i> TechSeminar 2027
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-2">
+                    <li class="nav-item">
+                        <a class="nav-link active fw-semibold" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#programme">Programme</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#registration">Registration</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                    <span class="badge event-badge mb-3">UNIVERSITY EVENT</span>
+                    <h1 class="display-5 fw-bold mb-3">Campus Technology Seminar 2027</h1>
+                    <p class="lead text-muted mb-3">
+                        Explore the Future of Artificial Intelligence and Digital Innovation.
+                    </p>
+                    <p class="mb-1"><strong>Date:</strong> 15 February 2027</p>
+                    <p class="mb-4"><strong>Venue:</strong> University Hall</p>
+                    <div class="d-flex flex-wrap gap-2">
+                        <a href="#registration" class="btn btn-dark px-4 py-2">Register Now</a>
+                        <button type="button" class="btn btn-outline-dark px-4 py-2" data-bs-toggle="modal" data-bs-target="#eventDetailsModal">
+                            Event Details
+                        </button>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-placeholder d-flex justify-content-center align-items-center">
+                        <i class="bi bi-laptop display-1 text-secondary"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="py-5 bg-white">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-7">
+                    <h2 class="fw-bold mb-3">About the Seminar</h2>
+                    <p class="text-muted">
+                        Campus Technology Seminar 2027 is an academic event organised to introduce students to emerging technologies and digital innovation.
+                    </p>
+                    <p class="text-muted mb-0">
+                        Participants will have the opportunity to learn about Artificial Intelligence, Cybersecurity and Cloud Computing.
+                    </p>
+                </div>
+                <div class="col-lg-5">
+                    <div class="tagline-box p-4">
+                        <h4 class="fw-bold mb-2">Learn. Explore. Innovate.</h4>
+                        <p class="text-muted mb-0">
+                            Discover new opportunities in the world of technology.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="programme" class="py-5 bg-light border-top border-bottom">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Seminar Programme</h2>
+                <p class="text-muted">Explore our featured technology sessions.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Session 1 Card -->
+                <div class="col-md-4">
+                    <div class="card h-100 programme-card">
+                        <div class="card-img-top programme-icon-box d-flex justify-content-center align-items-center">
+                            <i class="bi bi-robot display-4 text-secondary"></i>
+                        </div>
+                        <div class="card-body">
+                            <small class="text-muted d-block mb-1">Session 1</small>
+                            <h5 class="card-title fw-bold">Artificial Intelligence</h5>
+                            <p class="card-text text-muted">
+                                Introduction to AI applications, machine learning and intelligent systems.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white text-center fw-semibold">
+                            9.00 AM - 10.30 AM
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 programme-card">
+                        <div class="card-img-top programme-icon-box d-flex justify-content-center align-items-center">
+                            <i class="bi bi-lock-fill display-4 text-secondary"></i>
+                        </div>
+                        <div class="card-body">
+                            <small class="text-muted d-block mb-1">Session 2</small>
+                            <h5 class="card-title fw-bold">Cybersecurity</h5>
+                            <p class="card-text text-muted">
+                                Understanding digital security, cyber threats and online protection.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white text-center fw-semibold">
+                            11.00 AM - 12.30 PM
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 programme-card">
+                        <div class="card-img-top programme-icon-box d-flex justify-content-center align-items-center">
+                            <i class="bi bi-cloud-fill display-4 text-secondary"></i>
+                        </div>
+                        <div class="card-body">
+                            <small class="text-muted d-block mb-1">Session 3</small>
+                            <h5 class="card-title fw-bold">Cloud Computing</h5>
+                            <p class="card-text text-muted">
+                                Exploring cloud platforms, services and infrastructure.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white text-center fw-semibold">
+                            2.00 PM - 3.30 PM
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="registration" class="py-5 bg-white">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold">Event Registration</h2>
+                <p class="text-muted">Complete the form below to register for the seminar.</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-lg-6">
+                    <div class="registration-box p-4">
+                        <form id="registrationForm" novalidate>
+
+                            <div class="mb-3">
+                                <label for="fullName" class="form-label fw-semibold">Full Name</label>
+                                <input type="text" class="form-control" id="fullName" placeholder="Enter your name">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="emailAddress" class="form-label fw-semibold">Email Address</label>
+                                <input type="email" class="form-control" id="emailAddress" placeholder="example@email.com">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="participantCategory" class="form-label fw-semibold">Participant Category</label>
+                                <select class="form-select" id="participantCategory">
+                                    <option value="">Select category</option>
+                                    <option value="Student">Student</option>
+                                    <option value="Staff">Staff</option>
+                                </select>
+                            </div>
+
+                            <div class="form-check mb-3">
+                                <input class="form-check-input" type="checkbox" id="agreementCheck">
+                                <label class="form-check-label" for="agreementCheck">
+                                    I agree to the <a href="#registration">registration terms</a>.
+                                </label>
+                            </div>
+
+                            <div id="formMessage" class="mb-3"></div>
+
+                            <button type="submit" class="btn btn-dark w-100 py-2">Submit Registration</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 bg-light border-top text-center">
+        <div class="container">
+            <p class="fw-bold mb-1">Campus Technology Seminar 2027</p>
+            <p class="text-muted mb-1">Faculty of Computer Science and Mathematics</p>
+            <p class="text-muted small mb-0">&copy; All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="eventDetailsModal" tabindex="-1" aria-labelledby="eventDetailsModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-light">
+                    <h5 class="modal-title fw-bold" id="eventDetailsModalLabel">Event Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <table class="table table-borderless mb-0">
+                        <tbody>
+                            <tr>
+                                <th scope="row" class="w-25">Event:</th>
+                                <td>Campus Technology Seminar 2026</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Date:</th>
+                                <td>15 February 2027</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Venue:</th>
+                                <td>University Hall</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Organiser:</th>
+                                <td>Faculty of Computer Science and Mathematics</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://jsdelivr.net"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
